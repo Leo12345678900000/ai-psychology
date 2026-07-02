@@ -1,0 +1,16 @@
+node_modules
+dist
+*.local
+.env
+.env.*
+!.env.example
+.env.development.local
+.env.production.local
+.DS_Store
+components.d.ts
+auto-imports.d.ts
+internal/
+coverage/
+*.log
+.vscode/
+.idea/

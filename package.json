@@ -1,0 +1,60 @@
+{
+  "name": "ai-psychology",
+  "version": "0.1.0",
+  "description": "Vue 3 AI psychological assistant with user H5 and admin dashboard, SSE streaming, and emotional_chat integration",
+  "private": false,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:backend": "python server/dev_server.py",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "lint": "eslint src",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "vue-tsc --noEmit"
+  },
+  "keywords": [
+    "vue3",
+    "ai",
+    "psychology",
+    "chatbot",
+    "sse",
+    "pinia",
+    "emotional-chat"
+  ],
+  "dependencies": {
+    "@element-plus/icons-vue": "^2.3.1",
+    "axios": "^1.13.6",
+    "dexie": "^4.4.3",
+    "dompurify": "^3.2.4",
+    "echarts": "^5.6.0",
+    "element-plus": "^2.9.5",
+    "markdown-it": "^14.1.0",
+    "pinia": "^2.2.6",
+    "vant": "^4.9.15",
+    "vue": "^3.5.13",
+    "vue-router": "^4.5.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.17.0",
+    "@types/markdown-it": "^14.1.2",
+    "@types/node": "^22.10.2",
+    "@vant/auto-import-resolver": "^1.2.1",
+    "@vitejs/plugin-vue": "^5.2.1",
+    "@vue/test-utils": "^2.4.6",
+    "eslint": "^9.17.0",
+    "eslint-plugin-vue": "^9.32.0",
+    "globals": "^15.14.0",
+    "jsdom": "^25.0.1",
+    "less": "^4.2.1",
+    "postcss-px-to-viewport": "^1.1.1",
+    "typescript": "~5.7.2",
+    "typescript-eslint": "^8.18.2",
+    "unplugin-auto-import": "^0.19.0",
+    "unplugin-vue-components": "^0.27.4",
+    "vite": "^5.4.11",
+    "vitest": "^2.1.8",
+    "vue-tsc": "^2.1.10"
+  }
+}
